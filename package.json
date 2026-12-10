@@ -29,7 +29,7 @@
     "dotenv": "18.0.10",
     "codecov": "3.8.3",
     "conventional-changelog-conventionalcommits": "9.3.1",
-    "cz-conventional-changelog": "3.3.0",
+    "cz-conventional-changelog": "6.1.1",
     "nyc": "18.0.0",
     "standard": "17.1.2",
     "semantic-release": "25.0.9",
