@@ -1,3 +1,17 @@
+## [1.67.0](https://github.com/wmfs/sharepoint/compare/v1.66.0...v1.67.0) (2026-12-10)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#465](https://github.com/wmfs/sharepoint/issues/465)) ([ae2dedb](https://github.com/wmfs/sharepoint/commit/ae2dedbb541fe7018889a6b0412945c00cbd2415))
+* **deps-dev:** update dependency dotenv to v18.0.10 ([#460](https://github.com/wmfs/sharepoint/issues/460)) ([ab9e6a4](https://github.com/wmfs/sharepoint/commit/ab9e6a49b34a3388e9935ac3eeecb26aa2e724f0))
+* **deps-dev:** update dependency semantic-release to v26 ([#466](https://github.com/wmfs/sharepoint/issues/466)) ([3050a37](https://github.com/wmfs/sharepoint/commit/3050a37c363cd998453f6ee31cf4225641ece957))
+* **deps:** update dependency axios to v1.22.0 ([#464](https://github.com/wmfs/sharepoint/issues/464)) ([6e5641d](https://github.com/wmfs/sharepoint/commit/6e5641db2f4ca166166a3925b67bcb14c8c14d37))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([b77e59e](https://github.com/wmfs/sharepoint/commit/b77e59ebb35334445851826ac69bbf1bab17afd3))
+* use wmfs/tymly-ci@1 [sc-34622] ([#463](https://github.com/wmfs/sharepoint/issues/463)) ([d174875](https://github.com/wmfs/sharepoint/commit/d174875067beb2f8798768116581f7a7a684322a))
+
 ## [1.66.0](https://github.com/wmfs/sharepoint/compare/v1.65.0...v1.66.0) (2026-11-16)
 
 ### Build system dependencies :hammer:
